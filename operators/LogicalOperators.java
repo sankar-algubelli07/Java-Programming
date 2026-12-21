@@ -10,8 +10,8 @@ public class LogicalOperators {
 		System.out.println("@@@@@@@@@@@@@@@@@@@@@@@");
 		System.out.println("****Logical Operators****");
 
-		int age = 22;
-		int salary = 25000;
+//		int age = 22;
+//		int salary = 25000;
 
 		// Logical AND (&&): Both conditions must be true
 		System.out.println("Logical AND: " + (true && true));
