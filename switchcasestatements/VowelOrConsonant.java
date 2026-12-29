@@ -1,4 +1,6 @@
 package com.switchcasestatements;
+///1. Take a single alphabet character and 
+/// check whether it is a vowel (a, e, i, o, u in both cases) or a consonant.
 
 import java.util.Scanner;
 

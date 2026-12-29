@@ -1,15 +1,24 @@
+
 package com.loopingstatements;
 
 public class ForLoopDemo1 {
 
-	public static void main(String[] args) {
-		System.out.println("Main Method Started");
+    public static void main(String[] args) {
 
-		for (int i = 0; i <= 10; i++) {
-			System.out.println("Hello :" + i);
-		}
+        // Printing message before starting the for loop
+        System.out.println("Main Method Started");
 
-		System.out.println("Main Method ended");
-	}
+        // For loop initialization, condition checking and increment
+        for (int i = 0; i <= 10; i++) {
+
+            // Printing Hello along with the current value of i
+            System.out.println("Hello :" + i);
+
+        }
+
+        // Printing message after completion of the for loop
+        System.out.println("Main Method ended");
+
+    }
 
 }
