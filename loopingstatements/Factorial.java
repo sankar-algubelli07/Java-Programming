@@ -25,14 +25,14 @@ public class Factorial {
 		Scanner sc = new Scanner(System.in);
 	System.out.println("Enter a number :");
 		int n = sc.nextInt();
-		f.isPerfect(n);
+		f.factorial(n);
 
 		sc.close();
 	}
 		
 		
 
-	void isPerfect(int n) {
+	void factorial(int n) {
 
 		int fact = 1;
 

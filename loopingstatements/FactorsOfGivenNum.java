@@ -1,5 +1,5 @@
 package com.loopingstatements;
-
+///Factorial is the multiplication of all positive integers from 1 to a given number.
 import java.util.Scanner;
 
 public class FactorsOfGivenNum {
